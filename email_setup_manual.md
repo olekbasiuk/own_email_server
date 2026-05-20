@@ -153,8 +153,8 @@ docker network create mailer_network
 
 Path:
 
-```text
-/root/mail-server/docker-compose.yml
+```
+nano /root/mail-server/docker-compose.yml
 ```
 
 Content:
@@ -226,7 +226,7 @@ chmod -R 777 /root/mail-data
 Path:
 
 ```text
-/etc/caddy/Caddyfile
+nano /etc/caddy/Caddyfile
 ```
 
 Content:
